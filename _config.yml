@@ -1,0 +1,120 @@
+# _config.yml - GitHub Pages Configuration
+
+# Site settings
+title: "🤖 Automation Hub - Official Site"
+description: "Control Center complet pentru automatizarea testărilor Playwright, deployment-uri și monitorizare proiecte GitHub"
+baseurl: "/automation-hub-site" # GitHub Pages subfolder
+url: "https://gzeu.github.io" # Your GitHub Pages URL
+
+# Author information
+author:
+  name: "George Pricop"
+  email: "pricopgeorge@gmail.com"
+  github: "Gzeu"
+  linkedin: "george-pricop"
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+theme: minima
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Exclude files from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - README.md
+  - LICENSE
+  - .gitignore
+
+# Include files
+include:
+  - _pages
+  - assets
+
+# Collections
+collections:
+  demos:
+    output: true
+    permalink: /:collection/:name/
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
+  - scope:
+      path: "_demos"
+      type: "demos"
+    values:
+      layout: "demo"
+
+# SEO settings
+seo:
+  type: WebSite
+  name: "Automation Hub"
+  links:
+    - "https://github.com/Gzeu/automation-hub-api"
+    - "https://github.com/Gzeu/playwright-testing-guide"
+
+# Social media
+social:
+  name: "George Pricop"
+  links:
+    - "https://github.com/Gzeu"
+    - "https://linkedin.com/in/george-pricop"
+
+# GitHub Pages specific
+github:
+  repository_url: "https://github.com/Gzeu/automation-hub-site"
+  repository_name: "automation-hub-site"
+  owner_name: "Gzeu"
+  owner_url: "https://github.com/Gzeu"
+
+# Custom variables
+automation_hub:
+  api_url: "https://automation-hub-api.onrender.com" # Change when deployed
+  version: "1.0.0"
+  repositories:
+    live:
+      - name: "ViralSafe Platform"
+        url: "https://viralsafe-platform-free.vercel.app"
+        repo: "https://github.com/Gzeu/viralsafe-platform-free"
+      - name: "StardustEngine API"
+        url: "https://stardustengine-api.onrender.com"
+        repo: "https://github.com/Gzeu/StardustEngine"
+      - name: "Portfolio Personal"
+        url: "https://gzeu.github.io"
+        repo: "https://github.com/Gzeu/Gzeu.github.io"
+    development:
+      - name: "DevOps Audit Automation UI"
+        repo: "https://github.com/Gzeu/devops-audit-automation-ui"
+        tech: "Remix/TypeScript"
+      - name: "Modern Retro Cyber"
+        repo: "https://github.com/Gzeu/modern-retro-cyber"
+        tech: "Web3/Gaming"
+      - name: "Blockchain Intelligence Suite"
+        repo: "https://github.com/Gzeu/blockchain-intelligence-suite"
+        tech: "AI/ML"
+
+# Analytics (optional)
+google_analytics: # Add your GA tracking ID here
+
+# Performance
+compress_html:
+  clippings: all
+  comments: all
+  endings: all
+  startings: [html, head, body]
